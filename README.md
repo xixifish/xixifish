@@ -1,6 +1,7 @@
 ### Hi 👋
 
-I'm Jing. Designing a product is half the fun. Building it is the other half.
+I'm Jing. 
+"Designing a product is half the fun. Building it is the other half."
 
 📍 Based in Sydney, open to frontend and design engineering roles in Sydney, Auckland or remote.
 
