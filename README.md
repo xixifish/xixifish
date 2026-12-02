@@ -1,7 +1,6 @@
 ### Hi 👋
 
 I'm Jing. Designing a product is half the fun. Building it is the other half.
-
 📍 Based in Sydney. Open to roles where I can design and build products, in Australia, New Zealand or remote.
 
 Check out some of my work:
